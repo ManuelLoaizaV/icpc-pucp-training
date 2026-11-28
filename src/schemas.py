@@ -36,6 +36,7 @@ class LectureTag(StrEnum):
     RECURSION = "recursion"
     BRUTE_FORCE = "brute-force"
     COMPLETE_SEARCH = "complete-search"
+    MEET_IN_THE_MIDDLE = "meet-in-the-middle"
     BINARY_SEARCH = "binary-search"
     DIVIDE_AND_CONQUER = "divide-and-conquer"
     CONSTRUCTIVE = "constructive"
