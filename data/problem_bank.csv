@@ -194,6 +194,7 @@ Road Construction,https://cses.fi/problemset/task/1676,cses,easy,dsu,false,
 Regalos para Jerry,https://coj.157-180-26-18.sslip.io/24h/problems/2756,coj,medium,dsu,false,Sort input and queries.
 Dynamic Range Sum Queries,https://cses.fi/problemset/task/1648/,cses,easy,fenwick-tree,true,[Template]
 Mega Inversions,https://open.kattis.com/problems/megainversions,kattis,easy,fenwick-tree,false,Use 2 FTs.
+Ordenando la cola,https://coj.157-180-26-18.sslip.io/24h/problems/3361,coj,medium,fenwick-tree,false,Find k-th permutation.
 List Removals,https://cses.fi/problemset/task/1749/,cses,medium,fenwick-tree,false,Simulate OST find_by_order with a FT.
 Static Range Minimum Queries,https://cses.fi/problemset/task/1647,cses,easy,sparse-table,false,
 Where's My Water?,https://codeforces.com/contest/2207/problem/C,codeforces,medium,sparse-table,false,
