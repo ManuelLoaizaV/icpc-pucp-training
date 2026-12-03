@@ -155,9 +155,10 @@ The Meeting Place Cannot Be Changed,https://codeforces.com/problemset/problem/78
 Present,https://codeforces.com/problemset/problem/460/C,codeforces,hard,binary-search,false,
 Array Division,https://cses.fi/problemset/task/1085,cses,hard,binary-search,false,
 Multiplication Table,https://cses.fi/problemset/task/2422,cses,hard,binary-search,false,
-Pink-Black,https://codeforces.com/contest/2292/problem/F,codeforces,medium,graph-traversal,false,State-space graph
+Pink-Black,https://codeforces.com/contest/2292/problem/F,codeforces,medium,graph-traversal,false,"State-space graph."
 Yukari Yakumo and the Boundary Stones (Hard Version),https://codeforces.com/contest/2288/problem/B2,codeforces,medium,constructive,false,
 Find The Zero,https://codeforces.com/contest/2209/problem/C,codeforces,easy,interactive,false,
+Easy Divisors,https://coj.157-180-26-18.sslip.io/24h/problems/3303,coj,medium,divisibility,false,"Get factors, upper bound and lower bound."
 Mortal Kombat Tower,https://codeforces.com/problemset/problem/1418/C,codeforces,easy,dp,false,
 Yukari Yakumo and the Boundary Stones (Easy Version),https://codeforces.com/contest/2288/problem/B1,codeforces,easy,dp,false,
 Dice Combinations,https://cses.fi/problemset/task/1633/,cses,easy,dp,false,
