@@ -58,6 +58,9 @@ Nearly Lucky Number,https://codeforces.com/problemset/problem/110/A,codeforces,m
 Kefa and First Steps,https://codeforces.com/problemset/problem/580/A,codeforces,medium,for-while,false,
 IQ test,https://codeforces.com/problemset/problem/25/A,codeforces,medium,for-while,false,
 Mandelbrot,https://open.kattis.com/problems/mandelbrot,kattis,medium,for-while,false,
+Keys and Lockers,https://codeforces.com/contest/2295/problem/A,codeforces,medium,for-while,false,"Be cautious about the min value."
+Banana Boxes,https://codeforces.com/contest/2295/problem/B,codeforces,medium,for-while,false,"Permutation."
+Tedious Problem,https://codeforces.com/contest/2295/problem/C,codeforces,easy,greedy,false,"Sorting by in-place updates."
 Coins,https://atcoder.jp/contests/abc087/tasks/abc087_b,atcoder,hard,for-while,false,
 Unexpressed,https://atcoder.jp/contests/abc193/tasks/abc193_c,atcoder,hard,for-while,false,
 Clock and Strings,https://codeforces.com/problemset/problem/1971/C,codeforces,hard,for-while,false,
@@ -96,6 +99,7 @@ Queue at the School,https://codeforces.com/problemset/problem/266/B,codeforces,m
 Dubstep,https://codeforces.com/problemset/problem/208/A,codeforces,medium,strings,false,
 Obtain The String,https://codeforces.com/problemset/problem/1295/C,codeforces,hard,strings,false,
 Remove the Substring (easy version),https://codeforces.com/contest/1203/problem/D1,codeforces,hard,strings,false,
+Big Jumps,https://codeforces.com/contest/2295/problem/D,codeforces,medium,strings,false,"Sum of distinct powers of two."
 Say No to Palindromes,https://codeforces.com/problemset/problem/1555/D,codeforces,hard,strings,false,
 Counting 2,https://atcoder.jp/contests/abc231/tasks/abc231_c,atcoder,easy,stl-algorithms,false,
 Guidebook,https://atcoder.jp/contests/abc128/tasks/abc128_b,atcoder,easy,stl-algorithms,false,
@@ -171,6 +175,8 @@ Coin Combinations II,https://cses.fi/problemset/task/1636/,cses,medium,dp,false,
 Phidias,https://dmoj.ca/problem/ioi04p4,dmoj,medium,dp,false,
 Time is Mooney,https://usaco.org/index.php?page=viewproblem2&cpid=993,usaco,medium,dp,false,
 Increasing Frequency,https://codeforces.com/problemset/problem/1082/E,codeforces,hard,dp,false,
+Division Path,https://codeforces.com/contest/2295/problem/E,codeforces,easy,dp-grids,false,"Paths in grid instead of building the DAG."
+Monkey Jumps,https://codeforces.com/contest/2295/problem/F,codeforces,medium,sssp,false,"Reduce quadratic transitions by monotonicity on sorted neighbors."
 Sherlock and His Girlfriend,https://codeforces.com/problemset/problem/776/B,codeforces,easy,sieve,false,
 Noldbach problem,https://codeforces.com/problemset/problem/17/A,codeforces,easy,sieve,false,
 T-primes,https://codeforces.com/problemset/problem/230/B,codeforces,easy,sieve,false,
